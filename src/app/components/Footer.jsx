@@ -2,6 +2,7 @@ import Link from "next/link";
 
 import {
   HeartHandshake,
+  UsersRound,
   Mail,
   MapPin,
   ArrowUpRight
@@ -22,7 +23,7 @@ export default function Footer() {
         <div>
           <Link href="/" className="inline-flex items-center gap-2.5">
             <span className="grid h-10 w-10 place-items-center rounded-xl bg-teal-500 text-white">
-              <HeartHandshake className="h-5 w-5" />
+              <UsersRound className="h-5 w-5" />
             </span>
             <span className="text-lg font-extrabold">YouthCollab</span>
           </Link>

@@ -10,9 +10,9 @@ const features = [
 ];
 
 const gallery = [
-  { image: "https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=900&q=80", title: "A helping hand", type: "Community support" },
-  { image: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=900&q=80", title: "Greener streets", type: "Plantation" },
-  { image: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=900&q=80", title: "People power", type: "Volunteering" },
+  { image: "https://images.unsplash.com/photo-1599059813005-11265ba4b4ce?auto=format&fit=crop&w=900&q=80", title: "A helping hand", type: "Food distribution" },
+  { image: "https://images.unsplash.com/photo-1544928938-6852c1925194?auto=format&fit=crop&w=900&q=80", title: "Greener streets", type: "Community gardening" },
+  { image: "https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=900&q=80", title: "Every contribution counts", type: "Community support" },
 ];
 
 export default function HomePage() {
@@ -32,8 +32,8 @@ export default function HomePage() {
           <div className="relative mx-auto w-full max-w-[540px]">
             <div className="absolute -right-3 -top-4 h-28 w-28 rounded-full border border-teal-300/70 dark:border-teal-700" />
             <div className="relative grid grid-cols-[1.15fr_.85fr] items-center gap-3 sm:gap-4">
-              <div className="overflow-hidden rounded-[2rem] rounded-br-[5rem] shadow-2xl shadow-teal-900/15"><img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=1000&q=85" alt="Volunteers working together to support their community" className="h-[350px] w-full object-cover sm:h-[425px]" /></div>
-              <div className="space-y-3 sm:space-y-4"><div className="overflow-hidden rounded-[1.7rem] rounded-bl-[4rem] shadow-xl shadow-teal-900/10"><img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=700&q=85" alt="Volunteers caring for the environment" className="h-[190px] w-full object-cover sm:h-[235px]" /></div><div className="rounded-[1.7rem] bg-white p-4 shadow-xl shadow-teal-900/10 dark:bg-slate-900 sm:p-5"><span className="grid h-10 w-10 place-items-center rounded-xl bg-teal-50 text-teal-700 dark:bg-teal-950 dark:text-teal-300"><Sprout className="h-5 w-5" /></span><p className="mt-3 text-sm font-bold text-slate-900 dark:text-white">Every action matters.</p><p className="mt-1 text-xs leading-5 text-slate-500 dark:text-slate-400">Start with one small step near you.</p></div></div>
+              <div className="overflow-hidden rounded-[2rem] rounded-br-[5rem] shadow-2xl shadow-teal-900/15"><img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?auto=format&fit=crop&w=1000&q=85" alt="Community volunteers joining hands" className="h-[350px] w-full object-cover sm:h-[425px]" /></div>
+              <div className="space-y-3 sm:space-y-4"><div className="overflow-hidden rounded-[1.7rem] rounded-bl-[4rem] shadow-xl shadow-teal-900/10"><img src="https://images.unsplash.com/photo-1598335624134-5bceb5de202d?auto=format&fit=crop&w=700&q=85" alt="Volunteers planting a tree together" className="h-[190px] w-full object-cover sm:h-[235px]" /></div><div className="rounded-[1.7rem] bg-white p-4 shadow-xl shadow-teal-900/10 dark:bg-slate-900 sm:p-5"><span className="grid h-10 w-10 place-items-center rounded-xl bg-teal-50 text-teal-700 dark:bg-teal-950 dark:text-teal-300"><Sprout className="h-5 w-5" /></span><p className="mt-3 text-sm font-bold text-slate-900 dark:text-white">Every action matters.</p><p className="mt-1 text-xs leading-5 text-slate-500 dark:text-slate-400">Start with one small step near you.</p></div></div>
             </div>
             <div className="absolute -bottom-5 left-3 rounded-2xl border border-white/80 bg-white/95 px-4 py-3 shadow-xl dark:border-slate-800 dark:bg-slate-900 sm:left-8"><p className="text-xs font-semibold text-slate-500 dark:text-slate-400">Better, together</p><p className="mt-1 text-sm font-extrabold text-teal-800 dark:text-teal-300">One community at a time</p></div>
           </div>

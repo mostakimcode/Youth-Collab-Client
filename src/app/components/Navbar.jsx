@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { ArrowUpRight, ChevronDown, HeartHandshake, LogOut, Menu, Moon, Sun, X, PlusCircle, Settings2, CalendarCheck } from "lucide-react";
+import { ArrowUpRight, ChevronDown, UsersRound, LogOut, Menu, Moon, Sun, X, PlusCircle, Settings2, CalendarCheck } from "lucide-react";
 import { authClient } from "@/app/lib/auth-client";
 import { useTheme } from "./ThemeProvider";
 import { useToast } from "./ToastProvider";
@@ -64,7 +64,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-xl dark:border-slate-800 dark:bg-slate-950/90">
       <nav className="page-shell flex h-[76px] items-center justify-between gap-4" aria-label="Main navigation">
         <Link href="/" className="flex shrink-0 items-center gap-2.5" aria-label="YouthCollab home">
-          <span className="grid h-10 w-10 place-items-center rounded-xl bg-teal-700 text-white shadow-sm"><HeartHandshake className="h-5 w-5" /></span>
+          <span className="grid h-10 w-10 place-items-center rounded-xl bg-teal-700 text-white shadow-sm"><UsersRound className="h-5 w-5" /></span>
           <span className="leading-tight"><span className="block text-[17px] font-extrabold tracking-tight text-slate-900 dark:text-white">Youth<span className="text-teal-700 dark:text-teal-300">Collab</span></span><span className="hidden text-[10px] font-medium tracking-[0.12em] text-slate-500 sm:block">GOOD THINGS HAPPEN TOGETHER</span></span>
         </Link>
 
