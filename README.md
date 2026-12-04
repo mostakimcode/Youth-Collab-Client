@@ -7,7 +7,6 @@ YouthCollab is a community-driven social development platform where people can d
 🌐 **Live Website:** https://youth-collab-client.vercel.app
 
 
-
 ## ✨ Key Features
 
 - **Event Discovery:** Explore upcoming community service events and find opportunities to contribute to society.
