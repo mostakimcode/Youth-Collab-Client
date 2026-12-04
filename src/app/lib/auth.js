@@ -14,7 +14,12 @@ export const auth = betterAuth({
   appName: "YouthCollab",
   baseURL: process.env.BETTER_AUTH_URL,
   secret: process.env.BETTER_AUTH_SECRET,
-  trustedOrigins: [process.env.NEXT_PUBLIC_SITE_URL].filter(Boolean),
+trustedOrigins: [
+  "http://localhost:3000",
+  "http://127.0.0.1:3000",
+  "https://youth-collab-client.vercel.app",
+  process.env.NEXT_PUBLIC_SITE_URL,
+].filter(Boolean),
   database: mongodbAdapter(database, { client: mongoClient }),
   emailAndPassword: {
     enabled: true,
